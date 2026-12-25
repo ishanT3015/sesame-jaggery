@@ -9,37 +9,8 @@
         content="Sign in to your Sesame & Jaggery account to track orders and manage your profile.">
 
     <!-- Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Inter:wght@300;400;500&display=swap"
-        rel="stylesheet">
-
     <!-- Tailwind CSS -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    colors: {
-                        cream: '#FDFBF7',
-                        warmWhite: '#F9F7F3',
-                        sand: '#E5DFD5',
-                        stone: '#8C857A',
-                        clay: '#A6927F',
-                        olive: '#6B7362',
-                        charcoal: '#2C2C2C',
-                        softGray: '#F4F2ED',
-                        accent: '#C4A77D',
-                    },
-                    fontFamily: {
-                        serif: ['Cormorant Garamond', 'Georgia', 'serif'],
-                        sans: ['Inter', 'Helvetica Neue', 'sans-serif'],
-                    },
-                }
-            }
-        }
-    </script>
+    
 
     <!-- Supabase JS -->
     <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
@@ -50,7 +21,7 @@
         }
 
         body {
-            background-color: #FDFBF7;
+            background-color: #FFFFFF;
             -webkit-font-smoothing: antialiased;
         }
 
@@ -68,7 +39,7 @@
         }
 
         ::selection {
-            background-color: #C4A77D;
+            background-color: #1D120A;
             color: #fff;
         }
 
@@ -85,12 +56,12 @@
             left: 0;
             width: 0;
             height: 2px;
-            background: linear-gradient(90deg, #C4A77D, #6B7362);
+            background: linear-gradient(90deg, #1D120A, #1D120A);
             transition: width 0.3s ease;
         }
 
         .auth-tab.active {
-            color: #2C2C2C;
+            color: #1D120A;
         }
 
         .auth-tab.active::after {
@@ -102,8 +73,8 @@
         }
 
         .auth-input:focus {
-            border-color: #6B7362;
-            box-shadow: 0 0 0 3px rgba(107, 115, 98, 0.1);
+            border-color: #1D120A;
+            box-shadow: 0 0 0 3px rgba(29, 18, 10, 0.1);
         }
 
         .btn-loader {
@@ -111,7 +82,7 @@
             width: 16px;
             height: 16px;
             border: 2px solid rgba(253, 251, 247, 0.3);
-            border-top-color: #FDFBF7;
+            border-top-color: #FFFFFF;
             border-radius: 50%;
             animation: spin 0.6s linear infinite;
         }
@@ -154,7 +125,7 @@
             content: '';
             flex: 1;
             height: 1px;
-            background: linear-gradient(to right, transparent, #E5DFD5, transparent);
+            background: linear-gradient(to right, transparent, #E8E4DF, transparent);
         }
 
         .toast {
@@ -188,6 +159,9 @@
             border: 1px solid #BBF7D0;
         }
     </style>
+<link rel="preload" href="/public/fonts/anek.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="/public/food/icon.png">
+<link rel="stylesheet" href="/public/css/account.css?v=1">
 </head>
 
 <body class="font-sans text-charcoal antialiased min-h-screen">
@@ -205,7 +179,7 @@
                 <div class="flex items-center gap-6">
                     <a href="/"
                         class="text-sm font-light tracking-wide text-stone hover:text-charcoal transition-colors">
-                        ← Back to Shop
+                        Back to the shop
                     </a>
                 </div>
             </div>

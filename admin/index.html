@@ -8,37 +8,8 @@
     <meta name="robots" content="noindex, nofollow">
 
     <!-- Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Inter:wght@300;400;500;600&display=swap"
-        rel="stylesheet">
-
     <!-- Tailwind CSS -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    colors: {
-                        cream: '#FDFBF7',
-                        warmWhite: '#F9F7F3',
-                        sand: '#E5DFD5',
-                        stone: '#8C857A',
-                        clay: '#A6927F',
-                        olive: '#6B7362',
-                        charcoal: '#2C2C2C',
-                        softGray: '#F4F2ED',
-                        accent: '#C4A77D',
-                    },
-                    fontFamily: {
-                        serif: ['Cormorant Garamond', 'Georgia', 'serif'],
-                        sans: ['Inter', 'Helvetica Neue', 'sans-serif'],
-                    },
-                }
-            }
-        }
-    </script>
+    
 
     <!-- Supabase JS -->
     <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
@@ -56,13 +27,13 @@
         }
 
         ::selection {
-            background-color: #C4A77D;
+            background-color: #1D120A;
             color: #fff;
         }
 
         /* Admin sidebar */
         .admin-sidebar {
-            background: linear-gradient(180deg, #2C2C2C 0%, #1a1a1a 100%);
+            background: linear-gradient(180deg, #1D120A 0%, #1a1a1a 100%);
             transition: width 0.3s ease;
         }
 
@@ -80,12 +51,12 @@
 
         .admin-nav-item:hover {
             background: rgba(253, 251, 247, 0.08);
-            color: #FDFBF7;
+            color: #FFFFFF;
         }
 
         .admin-nav-item.active {
             background: rgba(196, 167, 125, 0.15);
-            color: #C4A77D;
+            color: #1D120A;
         }
 
         /* Admin content panels */
@@ -174,9 +145,9 @@
             font-size: 11px;
             text-transform: uppercase;
             letter-spacing: 0.05em;
-            color: #8C857A;
-            border-bottom: 1px solid #E5DFD5;
-            background: #F9F7F3;
+            color: #756A60;
+            border-bottom: 1px solid #E8E4DF;
+            background: #FFFFFF;
         }
 
         .admin-table tbody td {
@@ -198,7 +169,7 @@
         .status-select {
             appearance: none;
             padding: 4px 24px 4px 8px;
-            border: 1px solid #E5DFD5;
+            border: 1px solid #E8E4DF;
             border-radius: 6px;
             font-size: 12px;
             background: white url("data:image/svg+xml,%3Csvg fill='%238C857A' viewBox='0 0 20 20' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M7 7l3-3 3 3m0 6l-3 3-3-3'/%3E%3C/svg%3E") no-repeat right 4px center;
@@ -209,7 +180,7 @@
 
         .status-select:focus {
             outline: none;
-            border-color: #6B7362;
+            border-color: #1D120A;
         }
 
         /* Toast */
@@ -246,7 +217,7 @@
 
         /* Loading skeleton */
         .skeleton {
-            background: linear-gradient(90deg, #E5DFD5 25%, #F4F2ED 50%, #E5DFD5 75%);
+            background: linear-gradient(90deg, #E8E4DF 25%, #F4F2ED 50%, #E8E4DF 75%);
             background-size: 200% 100%;
             animation: shimmer 1.5s ease-in-out infinite;
             border-radius: 4px;
@@ -292,7 +263,7 @@
         /* Chart placeholder */
         .chart-area {
             height: 200px;
-            background: linear-gradient(180deg, rgba(107, 115, 98, 0.05) 0%, rgba(107, 115, 98, 0.02) 100%);
+            background: linear-gradient(180deg, rgba(29, 18, 10, 0.05) 0%, rgba(29, 18, 10, 0.02) 100%);
             border-radius: 8px;
             display: flex;
             align-items: flex-end;
@@ -303,7 +274,7 @@
         .chart-bar {
             flex: 1;
             border-radius: 4px 4px 0 0;
-            background: linear-gradient(180deg, #C4A77D, #6B7362);
+            background: linear-gradient(180deg, #1D120A, #1D120A);
             transition: height 0.8s ease;
             min-height: 8px;
         }
@@ -313,7 +284,7 @@
             padding: 6px 14px;
             border-radius: 6px;
             font-size: 12px;
-            color: #8C857A;
+            color: #756A60;
             transition: all 0.2s ease;
             cursor: pointer;
         }
@@ -323,10 +294,13 @@
         }
 
         .filter-tab.active {
-            background: #2C2C2C;
-            color: #FDFBF7;
+            background: #1D120A;
+            color: #FFFFFF;
         }
     </style>
+<link rel="preload" href="/public/fonts/anek.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="/public/food/icon.png">
+<link rel="stylesheet" href="/public/css/account.css?v=1">
 </head>
 
 <body class="font-sans text-charcoal antialiased">

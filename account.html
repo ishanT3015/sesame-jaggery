@@ -9,37 +9,8 @@
         content="Manage your Sesame & Jaggery account, view order history, and update your profile.">
 
     <!-- Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Inter:wght@300;400;500&display=swap"
-        rel="stylesheet">
-
     <!-- Tailwind CSS -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    colors: {
-                        cream: '#FDFBF7',
-                        warmWhite: '#F9F7F3',
-                        sand: '#E5DFD5',
-                        stone: '#8C857A',
-                        clay: '#A6927F',
-                        olive: '#6B7362',
-                        charcoal: '#2C2C2C',
-                        softGray: '#F4F2ED',
-                        accent: '#C4A77D',
-                    },
-                    fontFamily: {
-                        serif: ['Cormorant Garamond', 'Georgia', 'serif'],
-                        sans: ['Inter', 'Helvetica Neue', 'sans-serif'],
-                    },
-                }
-            }
-        }
-    </script>
+    
 
     <!-- Supabase JS -->
     <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
@@ -50,7 +21,7 @@
         }
 
         body {
-            background-color: #FDFBF7;
+            background-color: #FFFFFF;
             -webkit-font-smoothing: antialiased;
         }
 
@@ -68,7 +39,7 @@
         }
 
         ::selection {
-            background-color: #C4A77D;
+            background-color: #1D120A;
             color: #fff;
         }
 
@@ -79,9 +50,9 @@
         }
 
         .sidebar-link.active {
-            background: linear-gradient(90deg, rgba(107, 115, 98, 0.08), transparent);
-            border-left-color: #6B7362;
-            color: #2C2C2C;
+            background: linear-gradient(90deg, rgba(29, 18, 10, 0.08), transparent);
+            border-left-color: #1D120A;
+            color: #1D120A;
         }
 
         .sidebar-link:hover:not(.active) {
@@ -192,7 +163,7 @@
 
         /* Loading skeleton */
         .skeleton {
-            background: linear-gradient(90deg, #F4F2ED 25%, #E5DFD5 50%, #F4F2ED 75%);
+            background: linear-gradient(90deg, #F4F2ED 25%, #E8E4DF 50%, #F4F2ED 75%);
             background-size: 200% 100%;
             animation: shimmer 1.5s ease-in-out infinite;
             border-radius: 4px;
@@ -237,10 +208,13 @@
             .mobile-tab.active {
                 background: white;
                 box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
-                color: #2C2C2C;
+                color: #1D120A;
             }
         }
     </style>
+<link rel="preload" href="/public/fonts/anek.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="/public/food/icon.png">
+<link rel="stylesheet" href="/public/css/account.css?v=1">
 </head>
 
 <body class="font-sans text-charcoal antialiased min-h-screen">

@@ -1,8 +1,22 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <!-- Google tag (gtag.js) -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy, Sesame &amp; Jaggery</title>
+<meta name="description" content="How Sesame &amp; Jaggery uses and protects your information.">
+<link rel="canonical" href="https://www.sesamejaggery.xyz/privacy">
+<meta property="og:title" content="Privacy, Sesame &amp; Jaggery">
+<meta property="og:description" content="How Sesame &amp; Jaggery uses and protects your information.">
+<meta property="og:image" content="https://www.sesamejaggery.xyz/public/food/share.jpg">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="/public/food/icon.png">
+<link rel="apple-touch-icon" href="/public/food/icon.png">
+<link rel="preload" href="/public/fonts/anek.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/public/css/site.css?v=1">
+<!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=AW-17856440949"></script>
     <script>
         window.dataLayer = window.dataLayer || [];
@@ -12,357 +26,91 @@
         gtag('config', 'AW-17856440949');
         gtag('config', 'G-5TT2X8FCWJ');
     </script>
-
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Privacy Policy | Sesame & Jaggery</title>
-    <script src="https://cdn.tailwindcss.com"></script>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link
-        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Inter:wght@300;400;500&display=swap"
-        rel="stylesheet">
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    colors: {
-                        cream: '#FDFBF7',
-                        charcoal: '#2C2C2C',
-                        stone: '#8C857A',
-                        sand: '#E5DFD5',
-                        olive: '#6B7362',
-                    },
-                    fontFamily: {
-                        serif: ['Cormorant Garamond', 'serif'],
-                        sans: ['Inter', 'sans-serif'],
-                    },
-                }
-            }
-        }
-    </script>
-    <style>
-        body {
-            font-family: 'Inter', sans-serif;
-        }
-
-        h1,
-        h2,
-        h3 {
-            font-family: 'Cormorant Garamond', serif;
-        }
-
-        /* ===== CUSTOM ANIMATED CURSOR ===== */
-        @media (min-width: 768px) {
-            body {
-                cursor: none;
-            }
-
-            a,
-            button,
-            input,
-            textarea,
-            select,
-            [role="button"] {
-                cursor: none;
-            }
-        }
-
-        .custom-cursor {
-            position: fixed;
-            width: 40px;
-            height: 40px;
-            border: 2px solid #C4A77D;
-            border-radius: 50%;
-            pointer-events: none;
-            z-index: 99999;
-            transform: translate(-50%, -50%);
-            transition: width 0.3s ease, height 0.3s ease, border-color 0.3s ease, background-color 0.3s ease, opacity 0.3s ease;
-            mix-blend-mode: difference;
-        }
-
-        .cursor-dot {
-            position: fixed;
-            width: 8px;
-            height: 8px;
-            background: linear-gradient(135deg, #C4A77D, #6B7362);
-            border-radius: 50%;
-            pointer-events: none;
-            z-index: 99999;
-            transform: translate(-50%, -50%);
-            transition: width 0.15s ease, height 0.15s ease;
-        }
-
-        .custom-cursor.cursor-hover {
-            width: 60px;
-            height: 60px;
-            border-color: #6B7362;
-            background: rgba(196, 167, 125, 0.1);
-        }
-
-        .cursor-dot.cursor-hover {
-            width: 12px;
-            height: 12px;
-        }
-
-        .custom-cursor.cursor-click {
-            width: 30px;
-            height: 30px;
-            background: rgba(107, 115, 98, 0.2);
-        }
-
-        .cursor-dot.cursor-click {
-            width: 4px;
-            height: 4px;
-        }
-
-        .cursor-ripple {
-            position: fixed;
-            width: 40px;
-            height: 40px;
-            border: 2px solid #C4A77D;
-            border-radius: 50%;
-            pointer-events: none;
-            z-index: 99998;
-            transform: translate(-50%, -50%);
-            animation: cursorRipple 0.6s ease-out forwards;
-        }
-
-        @keyframes cursorRipple {
-            0% {
-                width: 40px;
-                height: 40px;
-                opacity: 0.8;
-            }
-
-            100% {
-                width: 100px;
-                height: 100px;
-                opacity: 0;
-            }
-        }
-
-        .cursor-trail {
-            position: fixed;
-            width: 6px;
-            height: 6px;
-            background: rgba(196, 167, 125, 0.4);
-            border-radius: 50%;
-            pointer-events: none;
-            z-index: 99997;
-            transform: translate(-50%, -50%);
-            animation: cursorTrailFade 0.5s ease-out forwards;
-        }
-
-        @keyframes cursorTrailFade {
-            0% {
-                opacity: 1;
-            }
-
-            100% {
-                opacity: 0;
-                transform: translate(-50%, -50%) scale(0.3);
-            }
-        }
-
-        @media (max-width: 767px),
-        (hover: none) {
-
-            .custom-cursor,
-            .cursor-dot,
-            .cursor-ripple,
-            .cursor-trail {
-                display: none !important;
-            }
-
-            body {
-                cursor: auto;
-            }
-        }
-    </style>
 </head>
-
-<body class="bg-cream text-charcoal">
-    <!-- Custom Animated Cursor -->
-    <div class="custom-cursor" id="customCursor"></div>
-    <div class="cursor-dot" id="cursorDot"></div>
-
-    <!-- Navigation -->
-    <nav class="py-4 px-4 md:px-6 border-b border-sand">
-        <div class="max-w-4xl mx-auto flex items-center justify-between">
-            <a href="index.html" class="font-serif text-2xl tracking-wide">Sesame & Jaggery</a>
-            <a href="index.html" class="text-xs tracking-wide text-stone hover:text-charcoal">← Back to Home</a>
-        </div>
-    </nav>
-
-    <!-- Content -->
-    <main class="py-12 md:py-20 px-4 md:px-6">
-        <div class="max-w-3xl mx-auto">
-            <h1 class="font-serif text-3xl md:text-5xl font-light mb-4">Privacy Policy</h1>
-            <p class="text-sm text-stone mb-12">Last updated: January 6, 2026</p>
-
-            <div class="space-y-8 text-sm md:text-base font-light leading-relaxed text-stone">
-
-                <section>
-                    <h2 class="font-serif text-xl md:text-2xl text-charcoal mb-4">Introduction</h2>
-                    <p>At Sesame & Jaggery, we respect your privacy and are committed to protecting your personal data.
-                        This Privacy Policy explains how we collect, use, and safeguard your information when you use
-                        our website or purchase our products.</p>
-                </section>
-
-                <section>
-                    <h2 class="font-serif text-xl md:text-2xl text-charcoal mb-4">Information We Collect</h2>
-                    <p class="mb-4">We collect the following types of information:</p>
-
-                    <div class="space-y-4">
-                        <div class="bg-sand/50 p-4 rounded">
-                            <h3 class="font-medium text-charcoal mb-2">Personal Information</h3>
-                            <ul class="list-disc list-inside space-y-1 ml-2">
-                                <li>Name</li>
-                                <li>Email address</li>
-                                <li>Phone number</li>
-                                <li>Delivery address</li>
-                            </ul>
-                        </div>
-
-                        <div class="bg-sand/50 p-4 rounded">
-                            <h3 class="font-medium text-charcoal mb-2">Order Information</h3>
-                            <ul class="list-disc list-inside space-y-1 ml-2">
-                                <li>Products ordered</li>
-                                <li>Order history</li>
-                                <li>Payment transaction details</li>
-                            </ul>
-                        </div>
-
-                        <div class="bg-sand/50 p-4 rounded">
-                            <h3 class="font-medium text-charcoal mb-2">Technical Information</h3>
-                            <ul class="list-disc list-inside space-y-1 ml-2">
-                                <li>IP address</li>
-                                <li>Browser type</li>
-                                <li>Device information</li>
-                                <li>Cookies and usage data</li>
-                            </ul>
-                        </div>
-                    </div>
-                </section>
-
-                <section>
-                    <h2 class="font-serif text-xl md:text-2xl text-charcoal mb-4">How We Use Your Information</h2>
-                    <ul class="list-disc list-inside space-y-2 ml-4">
-                        <li>To process and fulfill your orders</li>
-                        <li>To communicate with you about your orders</li>
-                        <li>To send order confirmations and delivery updates</li>
-                        <li>To respond to your inquiries and provide customer support</li>
-                        <li>To send promotional communications (with your consent)</li>
-                        <li>To improve our website and services</li>
-                        <li>To comply with legal obligations</li>
-                    </ul>
-                </section>
-
-                <section>
-                    <h2 class="font-serif text-xl md:text-2xl text-charcoal mb-4">Data Security</h2>
-                    <p>We implement appropriate security measures to protect your personal data from unauthorized
-                        access, alteration, disclosure, or destruction. Payment transactions are processed through
-                        secure, encrypted payment gateways. We do not store your complete payment card details on our
-                        servers.</p>
-                </section>
-
-                <section>
-                    <h2 class="font-serif text-xl md:text-2xl text-charcoal mb-4">Third-Party Services</h2>
-                    <p>We may share your information with trusted third parties who assist us in operating our business:
-                    </p>
-                    <ul class="list-disc list-inside space-y-2 ml-4 mt-4">
-                        <li><strong>Payment processors:</strong> To process your payments securely</li>
-                        <li><strong>Delivery partners:</strong> To deliver your orders</li>
-                        <li><strong>Analytics providers:</strong> To understand website usage</li>
-                    </ul>
-                    <p class="mt-4">These third parties are obligated to maintain the confidentiality of your
-                        information.</p>
-                </section>
-
-                <section>
-                    <h2 class="font-serif text-xl md:text-2xl text-charcoal mb-4">Cookies</h2>
-                    <p>Our website uses cookies to enhance your browsing experience. Cookies are small files stored on
-                        your device that help us remember your preferences and understand how you use our website. You
-                        can control cookie settings through your browser.</p>
-                </section>
-
-                <section>
-                    <h2 class="font-serif text-xl md:text-2xl text-charcoal mb-4">Your Rights</h2>
-                    <p>You have the right to:</p>
-                    <ul class="list-disc list-inside space-y-2 ml-4 mt-4">
-                        <li>Access the personal data we hold about you</li>
-                        <li>Request correction of inaccurate data</li>
-                        <li>Request deletion of your data (subject to legal requirements)</li>
-                        <li>Opt-out of promotional communications</li>
-                        <li>Withdraw consent at any time</li>
-                    </ul>
-                </section>
-
-                <section>
-                    <h2 class="font-serif text-xl md:text-2xl text-charcoal mb-4">Data Retention</h2>
-                    <p>We retain your personal data for as long as necessary to fulfill the purposes for which it was
-                        collected, including to satisfy legal, accounting, or reporting requirements. Order data is
-                        typically retained for 7 years for tax and accounting purposes.</p>
-                </section>
-
-                <section>
-                    <h2 class="font-serif text-xl md:text-2xl text-charcoal mb-4">Children's Privacy</h2>
-                    <p>Our services are not directed to individuals under the age of 18. We do not knowingly collect
-                        personal information from children. If you believe we have inadvertently collected such
-                        information, please contact us immediately.</p>
-                </section>
-
-                <section>
-                    <h2 class="font-serif text-xl md:text-2xl text-charcoal mb-4">Changes to This Policy</h2>
-                    <p>We may update this Privacy Policy from time to time. Changes will be posted on this page with an
-                        updated revision date. We encourage you to review this policy periodically.</p>
-                </section>
-
-                <section>
-                    <h2 class="font-serif text-xl md:text-2xl text-charcoal mb-4">Contact Us</h2>
-                    <p>If you have any questions about this Privacy Policy or our data practices, please contact us:</p>
-                    <ul class="mt-4 space-y-1">
-                        <li>Email: ishandabhi631@gmail.com</li>
-                        <li>WhatsApp: +91 72620 53438</li>
-                        <li>Location: Virar, Mumbai, India</li>
-                    </ul>
-                </section>
-
-            </div>
-        </div>
-    </main>
-
-    <!-- Footer -->
-    <footer class="py-8 px-4 border-t border-sand">
-        <div class="max-w-4xl mx-auto flex flex-col md:flex-row md:items-center md:justify-between text-xs text-stone">
-            <p>© 2026 Sesame & Jaggery. All rights reserved.</p>
-            <div class="flex gap-4 mt-4 md:mt-0">
-                <a href="terms.html" class="hover:text-charcoal">Terms</a>
-                <a href="refund.html" class="hover:text-charcoal">Refund</a>
-                <a href="contact.html" class="hover:text-charcoal">Contact</a>
-            </div>
-        </div>
-    </footer>
-    <!-- Custom Cursor Script -->
-    <script>
-            (function initCustomCursor() {
-                if (window.innerWidth < 768 || 'ontouchstart' in window) return;
-                const cursor = document.getElementById('customCursor'), dot = document.getElementById('cursorDot');
-                if (!cursor || !dot) return;
-                let mouseX = 0, mouseY = 0, cursorX = 0, cursorY = 0, dotX = 0, dotY = 0, isMoving = false, moveTimeout = null;
-                const cursorEasing = 0.15, dotEasing = 0.25;
-                document.addEventListener('mousemove', (e) => { mouseX = e.clientX; mouseY = e.clientY; isMoving = true; clearTimeout(moveTimeout); moveTimeout = setTimeout(() => { isMoving = false; }, 100); });
-                function animateCursor() { cursorX += (mouseX - cursorX) * cursorEasing; cursorY += (mouseY - cursorY) * cursorEasing; dotX += (mouseX - dotX) * dotEasing; dotY += (mouseY - dotY) * dotEasing; cursor.style.left = `${cursorX}px`; cursor.style.top = `${cursorY}px`; dot.style.left = `${dotX}px`; dot.style.top = `${dotY}px`; requestAnimationFrame(animateCursor); }
-                animateCursor();
-                function createTrail() { if (!isMoving) return; const trail = document.createElement('div'); trail.className = 'cursor-trail'; trail.style.left = `${mouseX}px`; trail.style.top = `${mouseY}px`; document.body.appendChild(trail); setTimeout(() => trail.remove(), 500); }
-                setInterval(createTrail, 50);
-                document.querySelectorAll('a, button, input, textarea, select, [role="button"]').forEach(el => { el.addEventListener('mouseenter', () => { cursor.classList.add('cursor-hover'); dot.classList.add('cursor-hover'); }); el.addEventListener('mouseleave', () => { cursor.classList.remove('cursor-hover'); dot.classList.remove('cursor-hover'); }); });
-                document.addEventListener('mousedown', (e) => { cursor.classList.add('cursor-click'); dot.classList.add('cursor-click'); const ripple = document.createElement('div'); ripple.className = 'cursor-ripple'; ripple.style.left = `${e.clientX}px`; ripple.style.top = `${e.clientY}px`; document.body.appendChild(ripple); setTimeout(() => ripple.remove(), 600); });
-                document.addEventListener('mouseup', () => { cursor.classList.remove('cursor-click'); dot.classList.remove('cursor-click'); });
-                document.addEventListener('mouseleave', () => { cursor.style.opacity = '0'; dot.style.opacity = '0'; });
-                document.addEventListener('mouseenter', () => { cursor.style.opacity = '1'; dot.style.opacity = '1'; });
-            })();
-    </script>
+<body>
+<header class="head"><div class="wrap">
+<a class="brand" href="/">Sesame &amp; Jaggery</a>
+<nav><a href="/#food">Shop</a><a href="/#kitchen">Our kitchen</a><a href="/contact">Contact</a><a class="m auth-login-link" href="/login">Log in</a><a class="m auth-account-link hidden" href="/account">My account</a></nav>
+<div class="tools"><a class="auth-login-link" href="/login">Log in</a><a class="auth-account-link hidden" href="/account"><span class="auth-user-name">Account</span></a><a id="cartButton" style="display:inline-flex;color:inherit" href="/#cart">Cart<span class="count" id="cartCount"></span></a><button class="menu" aria-expanded="false">Menu</button></div>
+</div></header>
+<main class="page">
+<h1>Privacy policy</h1>
+<p class="when">Last updated: January 6, 2026</p>
+<h2>Introduction</h2>
+<p>At Sesame &amp; Jaggery, we respect your privacy and are committed to protecting your personal data. This Privacy Policy explains how we collect, use, and safeguard your information when you use our website or purchase our products.</p>
+<h2>Information We Collect</h2>
+<p>We collect the following types of information:</p>
+<h3>Personal Information</h3>
+<ul>
+<li>Name</li>
+<li>Email address</li>
+<li>Phone number</li>
+<li>Delivery address</li>
+</ul>
+<h3>Order Information</h3>
+<ul>
+<li>Products ordered</li>
+<li>Order history</li>
+<li>Payment transaction details</li>
+</ul>
+<h3>Technical Information</h3>
+<ul>
+<li>IP address</li>
+<li>Browser type</li>
+<li>Device information</li>
+<li>Cookies and usage data</li>
+</ul>
+<h2>How We Use Your Information</h2>
+<ul>
+<li>To process and fulfill your orders</li>
+<li>To communicate with you about your orders</li>
+<li>To send order confirmations and delivery updates</li>
+<li>To respond to your inquiries and provide customer support</li>
+<li>To send promotional communications (with your consent)</li>
+<li>To improve our website and services</li>
+<li>To comply with legal obligations</li>
+</ul>
+<h2>Data Security</h2>
+<p>We implement appropriate security measures to protect your personal data from unauthorized access, alteration, disclosure, or destruction. Payment transactions are processed through secure, encrypted payment gateways. We do not store your complete payment card details on our servers.</p>
+<h2>Third-Party Services</h2>
+<p>We may share your information with trusted third parties who assist us in operating our business:</p>
+<ul>
+<li><b>Payment processors:</b> To process your payments securely</li>
+<li><b>Delivery partners:</b> To deliver your orders</li>
+<li><b>Analytics providers:</b> To understand website usage</li>
+</ul>
+<p>These third parties are obligated to maintain the confidentiality of your information.</p>
+<h2>Cookies</h2>
+<p>Our website uses cookies to enhance your browsing experience. Cookies are small files stored on your device that help us remember your preferences and understand how you use our website. You can control cookie settings through your browser.</p>
+<h2>Your Rights</h2>
+<p>You have the right to:</p>
+<ul>
+<li>Access the personal data we hold about you</li>
+<li>Request correction of inaccurate data</li>
+<li>Request deletion of your data (subject to legal requirements)</li>
+<li>Opt-out of promotional communications</li>
+<li>Withdraw consent at any time</li>
+</ul>
+<h2>Data Retention</h2>
+<p>We retain your personal data for as long as necessary to fulfill the purposes for which it was collected, including to satisfy legal, accounting, or reporting requirements. Order data is typically retained for 7 years for tax and accounting purposes.</p>
+<h2>Children's Privacy</h2>
+<p>Our services are not directed to individuals under the age of 18. We do not knowingly collect personal information from children. If you believe we have inadvertently collected such information, please contact us immediately.</p>
+<h2>Changes to This Policy</h2>
+<p>We may update this Privacy Policy from time to time. Changes will be posted on this page with an updated revision date. We encourage you to review this policy periodically.</p>
+<h2>Contact Us</h2>
+<p>If you have any questions about this Privacy Policy or our data practices, please contact us:</p>
+<ul>
+<li>Email: <a href="mailto:ishandabhi631@gmail.com">ishandabhi631@gmail.com</a></li>
+<li>WhatsApp: <a href="https://wa.me/917262053438" target="_blank" rel="noopener">+91 72620 53438</a></li>
+<li>Location: Virar, Mumbai, India</li>
+</ul>
+</main>
+<footer class="foot"><div class="wrap">
+<div class="cols"><p>A question, a custom order or an allergy to check? <a href="https://wa.me/917262053438" target="_blank" rel="noopener">Message us on WhatsApp</a></p>
+<ul><li><a href="/#food">Shop</a></li><li><a href="/terms">Terms</a></li><li><a href="/about">About us</a></li><li><a href="/privacy">Privacy</a></li><li><a href="/contact">Contact</a></li><li><a href="/refund">Refunds</a></li><li><a href="/account">My account</a></li></ul></div>
+<a class="big" href="/">Sesame &amp; Jaggery</a>
+<small>© 2026 Sesame &amp; Jaggery. Home kitchen in Virar, Mumbai.</small>
+</div></footer>
+<script src="/js/head.js?v=1" defer></script>
 </body>
-
 </html>

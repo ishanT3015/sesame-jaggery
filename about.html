@@ -1,8 +1,22 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <!-- Google tag (gtag.js) -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Our story, Sesame &amp; Jaggery</title>
+<meta name="description" content="A family home kitchen in Virar making traditional sweets and snacks in small batches, with no preservatives.">
+<link rel="canonical" href="https://www.sesamejaggery.xyz/about">
+<meta property="og:title" content="Our story, Sesame &amp; Jaggery">
+<meta property="og:description" content="A family home kitchen in Virar making traditional sweets and snacks in small batches, with no preservatives.">
+<meta property="og:image" content="https://www.sesamejaggery.xyz/public/food/share.jpg">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="/public/food/icon.png">
+<link rel="apple-touch-icon" href="/public/food/icon.png">
+<link rel="preload" href="/public/fonts/anek.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/public/css/site.css?v=1">
+<!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=AW-17856440949"></script>
     <script>
         window.dataLayer = window.dataLayer || [];
@@ -12,333 +26,47 @@
         gtag('config', 'AW-17856440949');
         gtag('config', 'G-5TT2X8FCWJ');
     </script>
-
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>About Us | Sesame & Jaggery</title>
-    <script src="https://cdn.tailwindcss.com"></script>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link
-        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Inter:wght@300;400;500&display=swap"
-        rel="stylesheet">
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    colors: {
-                        cream: '#FDFBF7',
-                        charcoal: '#2C2C2C',
-                        stone: '#8C857A',
-                        sand: '#E5DFD5',
-                        olive: '#6B7362',
-                    },
-                    fontFamily: {
-                        serif: ['Cormorant Garamond', 'serif'],
-                        sans: ['Inter', 'sans-serif'],
-                    },
-                }
-            }
-        }
-    </script>
-    <style>
-        body {
-            font-family: 'Inter', sans-serif;
-        }
-
-        h1,
-        h2,
-        h3 {
-            font-family: 'Cormorant Garamond', serif;
-        }
-
-        /* ===== CUSTOM ANIMATED CURSOR ===== */
-        @media (min-width: 768px) {
-            body {
-                cursor: none;
-            }
-
-            a,
-            button,
-            input,
-            textarea,
-            select,
-            [role="button"] {
-                cursor: none;
-            }
-        }
-
-        .custom-cursor {
-            position: fixed;
-            width: 40px;
-            height: 40px;
-            border: 2px solid #C4A77D;
-            border-radius: 50%;
-            pointer-events: none;
-            z-index: 99999;
-            transform: translate(-50%, -50%);
-            transition: width 0.3s ease, height 0.3s ease, border-color 0.3s ease, background-color 0.3s ease, opacity 0.3s ease;
-            mix-blend-mode: difference;
-        }
-
-        .cursor-dot {
-            position: fixed;
-            width: 8px;
-            height: 8px;
-            background: linear-gradient(135deg, #C4A77D, #6B7362);
-            border-radius: 50%;
-            pointer-events: none;
-            z-index: 99999;
-            transform: translate(-50%, -50%);
-            transition: width 0.15s ease, height 0.15s ease;
-        }
-
-        .custom-cursor.cursor-hover {
-            width: 60px;
-            height: 60px;
-            border-color: #6B7362;
-            background: rgba(196, 167, 125, 0.1);
-        }
-
-        .cursor-dot.cursor-hover {
-            width: 12px;
-            height: 12px;
-        }
-
-        .custom-cursor.cursor-click {
-            width: 30px;
-            height: 30px;
-            background: rgba(107, 115, 98, 0.2);
-        }
-
-        .cursor-dot.cursor-click {
-            width: 4px;
-            height: 4px;
-        }
-
-        .cursor-ripple {
-            position: fixed;
-            width: 40px;
-            height: 40px;
-            border: 2px solid #C4A77D;
-            border-radius: 50%;
-            pointer-events: none;
-            z-index: 99998;
-            transform: translate(-50%, -50%);
-            animation: cursorRipple 0.6s ease-out forwards;
-        }
-
-        @keyframes cursorRipple {
-            0% {
-                width: 40px;
-                height: 40px;
-                opacity: 0.8;
-            }
-
-            100% {
-                width: 100px;
-                height: 100px;
-                opacity: 0;
-            }
-        }
-
-        .cursor-trail {
-            position: fixed;
-            width: 6px;
-            height: 6px;
-            background: rgba(196, 167, 125, 0.4);
-            border-radius: 50%;
-            pointer-events: none;
-            z-index: 99997;
-            transform: translate(-50%, -50%);
-            animation: cursorTrailFade 0.5s ease-out forwards;
-        }
-
-        @keyframes cursorTrailFade {
-            0% {
-                opacity: 1;
-            }
-
-            100% {
-                opacity: 0;
-                transform: translate(-50%, -50%) scale(0.3);
-            }
-        }
-
-        @media (max-width: 767px),
-        (hover: none) {
-
-            .custom-cursor,
-            .cursor-dot,
-            .cursor-ripple,
-            .cursor-trail {
-                display: none !important;
-            }
-
-            body {
-                cursor: auto;
-            }
-        }
-    </style>
 </head>
-
-<body class="bg-cream text-charcoal">
-    <!-- Custom Animated Cursor -->
-    <div class="custom-cursor" id="customCursor"></div>
-    <div class="cursor-dot" id="cursorDot"></div>
-
-    <!-- Navigation -->
-    <nav class="py-4 px-4 md:px-6 border-b border-sand">
-        <div class="max-w-4xl mx-auto flex items-center justify-between">
-            <a href="index.html" class="font-serif text-2xl tracking-wide">Sesame & Jaggery</a>
-            <a href="index.html" class="text-xs tracking-wide text-stone hover:text-charcoal">← Back to Home</a>
-        </div>
-    </nav>
-
-    <!-- Hero -->
-    <section class="py-12 md:py-20 px-4 md:px-6">
-        <div class="max-w-3xl mx-auto text-center">
-            <p class="text-xs tracking-widest uppercase text-stone mb-4">About Us</p>
-            <h1 class="font-serif text-3xl md:text-5xl font-light mb-6">Our Story</h1>
-            <p class="text-lg md:text-xl font-light text-stone leading-relaxed">
-                Food made with love, served with warmth
-            </p>
-        </div>
-    </section>
-
-    <!-- Content -->
-    <main class="pb-16 md:pb-24 px-4 md:px-6">
-        <div class="max-w-3xl mx-auto">
-            <div class="space-y-12 text-sm md:text-base font-light leading-relaxed text-stone">
-
-                <!-- Image -->
-                <div class="aspect-video bg-sand rounded overflow-hidden">
-                    <img src="./public/images/anime-kitchen.jpg?v=3" alt="Sesame & Jaggery - Home cooking"
-                        class="w-full h-full object-cover">
-                </div>
-
-                <section>
-                    <h2 class="font-serif text-2xl md:text-3xl text-charcoal mb-4">Who We Are</h2>
-                    <p class="mb-4">Sesame & Jaggery is a home-based food venture born from a simple belief: the best
-                        food comes from home kitchens, made with patience, love, and the finest ingredients.</p>
-                    <p>We are a family passionate about preserving traditional recipes while bringing them to your table
-                        with the same care and attention that has been passed down through generations.</p>
-                </section>
-
-                <section>
-                    <h2 class="font-serif text-2xl md:text-3xl text-charcoal mb-4">Our Philosophy</h2>
-                    <p class="mb-4">In a world of mass-produced food, we choose to slow down. Every jar of pickle, every
-                        batch of snacks, every sweet treat is handcrafted in small batches. We believe food should
-                        nourish not just the body, but also the soul.</p>
-                    <div class="grid md:grid-cols-3 gap-6 mt-8">
-                        <div class="bg-sand/50 p-6 rounded text-center">
-                            <h3 class="font-serif text-xl text-charcoal mb-2">Honest</h3>
-                            <p class="text-sm">No preservatives, no shortcuts, no compromises</p>
-                        </div>
-                        <div class="bg-sand/50 p-6 rounded text-center">
-                            <h3 class="font-serif text-xl text-charcoal mb-2">Fresh</h3>
-                            <p class="text-sm">Made to order, never sitting on shelves</p>
-                        </div>
-                        <div class="bg-sand/50 p-6 rounded text-center">
-                            <h3 class="font-serif text-xl text-charcoal mb-2">Homemade</h3>
-                            <p class="text-sm">Crafted with the same love as family meals</p>
-                        </div>
-                    </div>
-                </section>
-
-                <section>
-                    <h2 class="font-serif text-2xl md:text-3xl text-charcoal mb-4">What We Offer</h2>
-                    <ul class="space-y-4">
-                        <li class="flex items-start gap-4">
-                            <span class="w-2 h-2 rounded-full bg-olive mt-2 flex-shrink-0"></span>
-                            <div>
-                                <strong class="text-charcoal">Achar (Pickles)</strong>
-                                <p class="mt-1">Traditional pickles made with family recipes, sun-ripened and aged to
-                                    perfection</p>
-                            </div>
-                        </li>
-                        <li class="flex items-start gap-4">
-                            <span class="w-2 h-2 rounded-full bg-olive mt-2 flex-shrink-0"></span>
-                            <div>
-                                <strong class="text-charcoal">Namkeen (Snacks)</strong>
-                                <p class="mt-1">Handmade savoury snacks prepared fresh every week</p>
-                            </div>
-                        </li>
-                        <li class="flex items-start gap-4">
-                            <span class="w-2 h-2 rounded-full bg-olive mt-2 flex-shrink-0"></span>
-                            <div>
-                                <strong class="text-charcoal">Mithai (Sweets)</strong>
-                                <p class="mt-1">Pure ghee sweets made with natural sweeteners for special occasions</p>
-                            </div>
-                        </li>
-                        <li class="flex items-start gap-4">
-                            <span class="w-2 h-2 rounded-full bg-olive mt-2 flex-shrink-0"></span>
-                            <div>
-                                <strong class="text-charcoal">Thali (Meals)</strong>
-                                <p class="mt-1">Weekend home-style meals that taste like they came from your mother's
-                                    kitchen</p>
-                            </div>
-                        </li>
-                    </ul>
-                </section>
-
-                <section>
-                    <h2 class="font-serif text-2xl md:text-3xl text-charcoal mb-4">Our Promise</h2>
-                    <p>Every product that leaves our kitchen carries our promise of quality. We use only fresh,
-                        locally-sourced ingredients. We never use artificial preservatives or colours. What you get is
-                        pure, honest, homemade food — the way it should be.</p>
-                </section>
-
-                <section>
-                    <h2 class="font-serif text-2xl md:text-3xl text-charcoal mb-4">Location</h2>
-                    <p>We operate from our home kitchen in Virar, Mumbai, India. We currently serve customers within
-                        Virar and Mumbai areas.</p>
-                    <div class="bg-sand/50 p-6 rounded mt-6">
-                        <p class="text-charcoal font-medium">Sesame & Jaggery</p>
-                        <p class="mt-2">Virar, Mumbai<br>Maharashtra, India</p>
-                        <p class="mt-4">
-                            <a href="mailto:ishandabhi631@gmail.com"
-                                class="text-charcoal hover:underline">ishandabhi631@gmail.com</a><br>
-                            <a href="https://wa.me/917262053438" class="text-charcoal hover:underline">+91 72620
-                                53438</a>
-                        </p>
-                    </div>
-                </section>
-
-            </div>
-        </div>
-    </main>
-
-    <!-- Footer -->
-    <footer class="py-8 px-4 border-t border-sand">
-        <div class="max-w-4xl mx-auto flex flex-col md:flex-row md:items-center md:justify-between text-xs text-stone">
-            <p>© 2026 Sesame & Jaggery. All rights reserved.</p>
-            <div class="flex gap-4 mt-4 md:mt-0">
-                <a href="terms.html" class="hover:text-charcoal">Terms</a>
-                <a href="privacy.html" class="hover:text-charcoal">Privacy</a>
-                <a href="contact.html" class="hover:text-charcoal">Contact</a>
-            </div>
-        </div>
-    </footer>
-    <!-- Custom Cursor Script -->
-    <script>
-            (function initCustomCursor() {
-                if (window.innerWidth < 768 || 'ontouchstart' in window) return;
-                const cursor = document.getElementById('customCursor'), dot = document.getElementById('cursorDot');
-                if (!cursor || !dot) return;
-                let mouseX = 0, mouseY = 0, cursorX = 0, cursorY = 0, dotX = 0, dotY = 0, isMoving = false, moveTimeout = null;
-                const cursorEasing = 0.15, dotEasing = 0.25;
-                document.addEventListener('mousemove', (e) => { mouseX = e.clientX; mouseY = e.clientY; isMoving = true; clearTimeout(moveTimeout); moveTimeout = setTimeout(() => { isMoving = false; }, 100); });
-                function animateCursor() { cursorX += (mouseX - cursorX) * cursorEasing; cursorY += (mouseY - cursorY) * cursorEasing; dotX += (mouseX - dotX) * dotEasing; dotY += (mouseY - dotY) * dotEasing; cursor.style.left = `${cursorX}px`; cursor.style.top = `${cursorY}px`; dot.style.left = `${dotX}px`; dot.style.top = `${dotY}px`; requestAnimationFrame(animateCursor); }
-                animateCursor();
-                function createTrail() { if (!isMoving) return; const trail = document.createElement('div'); trail.className = 'cursor-trail'; trail.style.left = `${mouseX}px`; trail.style.top = `${mouseY}px`; document.body.appendChild(trail); setTimeout(() => trail.remove(), 500); }
-                setInterval(createTrail, 50);
-                document.querySelectorAll('a, button, input, textarea, select, [role="button"]').forEach(el => { el.addEventListener('mouseenter', () => { cursor.classList.add('cursor-hover'); dot.classList.add('cursor-hover'); }); el.addEventListener('mouseleave', () => { cursor.classList.remove('cursor-hover'); dot.classList.remove('cursor-hover'); }); });
-                document.addEventListener('mousedown', (e) => { cursor.classList.add('cursor-click'); dot.classList.add('cursor-click'); const ripple = document.createElement('div'); ripple.className = 'cursor-ripple'; ripple.style.left = `${e.clientX}px`; ripple.style.top = `${e.clientY}px`; document.body.appendChild(ripple); setTimeout(() => ripple.remove(), 600); });
-                document.addEventListener('mouseup', () => { cursor.classList.remove('cursor-click'); dot.classList.remove('cursor-click'); });
-                document.addEventListener('mouseleave', () => { cursor.style.opacity = '0'; dot.style.opacity = '0'; });
-                document.addEventListener('mouseenter', () => { cursor.style.opacity = '1'; dot.style.opacity = '1'; });
-            })();
-    </script>
+<body>
+<header class="head"><div class="wrap">
+<a class="brand" href="/">Sesame &amp; Jaggery</a>
+<nav><a href="/#food">Shop</a><a href="/#kitchen">Our kitchen</a><a href="/contact">Contact</a><a class="m auth-login-link" href="/login">Log in</a><a class="m auth-account-link hidden" href="/account">My account</a></nav>
+<div class="tools"><a class="auth-login-link" href="/login">Log in</a><a class="auth-account-link hidden" href="/account"><span class="auth-user-name">Account</span></a><a id="cartButton" style="display:inline-flex;color:inherit" href="/#cart">Cart<span class="count" id="cartCount"></span></a><button class="menu" aria-expanded="false">Menu</button></div>
+</div></header>
+<main class="page">
+<h1>Our story</h1>
+<h2>Who We Are</h2>
+<p>Sesame &amp; Jaggery is a home-based food venture born from a simple belief: the best food comes from home kitchens, made with patience, love, and the finest ingredients.</p>
+<p>We are a family passionate about preserving traditional recipes while bringing them to your table with the same care and attention that has been passed down through generations.</p>
+<h2>Our Philosophy</h2>
+<p>In a world of mass-produced food, we choose to slow down. Every jar of pickle, every batch of snacks, every sweet treat is handcrafted in small batches. We believe food should nourish not just the body, but also the soul.</p>
+<h3>Honest</h3>
+<p>No preservatives, no shortcuts, no compromises</p>
+<h3>Fresh</h3>
+<p>Made to order, never sitting on shelves</p>
+<h3>Homemade</h3>
+<p>Crafted with the same love as family meals</p>
+<h2>What We Offer</h2>
+<ul>
+<li><b>Achar (Pickles)</b> Traditional pickles made with family recipes, sun-ripened and aged to perfection</li>
+<li><b>Namkeen (Snacks)</b> Handmade savoury snacks prepared fresh every week</li>
+<li><b>Mithai (Sweets)</b> Pure ghee sweets made with natural sweeteners for special occasions</li>
+<li><b>Thali (Meals)</b> Weekend home-style meals that taste like they came from your mother's kitchen</li>
+</ul>
+<h2>Our Promise</h2>
+<p>Every product that leaves our kitchen carries our promise of quality. We use only fresh, locally-sourced ingredients. We never use artificial preservatives or colours. What you get is pure, honest, homemade food — the way it should be.</p>
+<h2>Location</h2>
+<p>We operate from our home kitchen in Virar, Mumbai, India. We currently serve customers within Virar and Mumbai areas.</p>
+<p>Sesame &amp; Jaggery</p>
+<p>Virar, Mumbai<br/>Maharashtra, India</p>
+<p><a href="mailto:ishandabhi631@gmail.com">ishandabhi631@gmail.com</a><br/> <a href="https://wa.me/917262053438">+91 72620 53438</a></p>
+</main>
+<footer class="foot"><div class="wrap">
+<div class="cols"><p>A question, a custom order or an allergy to check? <a href="https://wa.me/917262053438" target="_blank" rel="noopener">Message us on WhatsApp</a></p>
+<ul><li><a href="/#food">Shop</a></li><li><a href="/terms">Terms</a></li><li><a href="/about">About us</a></li><li><a href="/privacy">Privacy</a></li><li><a href="/contact">Contact</a></li><li><a href="/refund">Refunds</a></li><li><a href="/account">My account</a></li></ul></div>
+<a class="big" href="/">Sesame &amp; Jaggery</a>
+<small>© 2026 Sesame &amp; Jaggery. Home kitchen in Virar, Mumbai.</small>
+</div></footer>
+<script src="/js/head.js?v=1" defer></script>
 </body>
-
 </html>

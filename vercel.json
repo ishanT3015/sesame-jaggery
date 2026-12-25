@@ -24,6 +24,13 @@
   ],
   "routes": [
     {
+      "src": "/public/(fonts|food)/(.*)",
+      "headers": {
+        "Cache-Control": "public, max-age=604800"
+      },
+      "continue": true
+    },
+    {
       "src": "/",
       "dest": "/index.html"
     },
