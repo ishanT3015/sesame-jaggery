@@ -14,9 +14,9 @@
 <meta name="theme-color" content="#ffffff">
 <link rel="icon" href="/public/food/icon.png">
 <link rel="apple-touch-icon" href="/public/food/icon.png">
-<link rel="preload" href="/public/fonts/anek.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" as="image" href="/public/food/laddu.webp" imagesrcset="/public/food/laddu-s.webp 800w, /public/food/laddu.webp 1400w" imagesizes="(max-width: 900px) 92vw, 820px" fetchpriority="high">
-<link rel="stylesheet" href="/public/css/site.css?v=1">
+<link rel="preload" href="/public/box/closed.webp" as="image" fetchpriority="high">
+<link rel="preload" href="/public/fonts/geist.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/public/css/site.css?v=3">
 <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=AW-17856440949"></script>
     <script>
@@ -35,49 +35,52 @@
 <div class="tools"><a class="auth-login-link" href="/login">Log in</a><a class="auth-account-link hidden" href="/account"><span class="auth-user-name">Account</span></a><button id="cartButton" onclick="openCart()">Cart<span class="count" id="cartCount"></span></button><button class="menu" aria-expanded="false">Menu</button></div>
 </div></header>
 <main>
-<section class="wrap hero">
+<section class="wrap hero" id="food">
 <h1>Slow food, made with care at home</h1>
-<picture><img src="/public/food/laddu.webp" srcset="/public/food/laddu-s.webp 800w, /public/food/laddu.webp 1400w" sizes="(max-width: 900px) 92vw, 820px" width="1400" height="1222" alt="Sesame laddus with pieces of jaggery, piled in a carved wooden bowl" fetchpriority="high"></picture>
-<div class="low"><p>Til gud laddus, sukhdi, thepla and chips, cooked in small batches in our home kitchen in Virar.</p>
-<div><a class="btn" href="#food">Shop the food</a><a class="txt" href="https://wa.me/917262053438" target="_blank" rel="noopener">Ask on WhatsApp</a></div></div>
-</section>
-
-<section class="wrap sec" id="food" style="padding-top:clamp(20px,3vw,40px)">
-<div class="lead"><h2>What we make</h2><p>Everything is made to order, with no preservatives and no artificial colours.</p></div>
+<div class="stage">
+<div class="box" id="box"><canvas width="1408" height="1144" role="img" aria-label="A black sweet box holding laddus, sukhdi, thepla and chips"></canvas>
+<svg viewBox="0 0 1000 812.5"><polygon id="lid" points="275,360 725,360 763,689 747,778 253,778 237,689" role="button" tabindex="0" aria-label="Open or close the box"/><polygon class="cell" data-for="laddu" points="288,375 495,375 495,518 274,518"><title>Add Til Gud Laddu</title></polygon><polygon class="cell" data-for="dryfruit-sukhdi" points="505,375 712,375 726,518 505,518"><title>Add Dryfruit Sukhdi</title></polygon><polygon class="cell" data-for="thepla" points="273,525 495,525 494,688 258,688"><title>Add Fresh Thepla</title></polygon><polygon class="cell" data-for="pure-roots-chips" points="505,525 727,525 742,688 506,688"><title>Add Pure Roots Chips</title></polygon></svg></div>
 <div class="goods">
 <article class="good" data-id="laddu" data-name="Til Gud Laddu" data-price="99" data-img="./public/images/til-gud-laddu.jpg">
-<div class="shot"><img src="/public/food/laddu-s.webp" width="800" height="698" alt="Til gud laddus in a wooden bowl" loading="lazy" decoding="async" style="--w:74%"></div>
-<div class="top"><h3>Til Gud Laddu</h3><p class="price">₹99</p></div>
+<h3>Til Gud Laddu</h3>
 <p class="about">Traditional sesame and jaggery laddus.</p>
-<div class="buy"><div class="sizes" role="group" aria-label="Pack size"><button data-size="100g" data-price="99" aria-pressed="true">100g</button><button data-size="250g" data-price="199" aria-pressed="false">250g</button><button data-size="500g" data-price="350" aria-pressed="false">500g</button><button data-size="1kg" data-price="699" aria-pressed="false">1kg</button></div><button class="btn">Add to cart</button></div>
+<div class="sizes" role="group" aria-label="Pack size"><button data-size="100g" data-price="99" aria-pressed="true">100g</button><button data-size="250g" data-price="199" aria-pressed="false">250g</button><button data-size="500g" data-price="350" aria-pressed="false">500g</button><button data-size="1kg" data-price="699" aria-pressed="false">1kg</button></div>
+<div class="buy"><span class="price">₹99</span><button class="btn">Add to cart</button></div>
 </article>
 <article class="good" data-id="dryfruit-sukhdi" data-name="Dryfruit Sukhdi (125g)" data-price="199" data-img="./public/images/dryfruit-sukhdi.jpg">
-<div class="shot"><img src="/public/food/sukhdi.webp" width="1000" height="1039" alt="A stack of sukhdi topped with coconut" loading="lazy" decoding="async" style="--w:56%"></div>
-<div class="top"><h3>Dryfruit Sukhdi</h3><p class="price">₹199</p></div>
+<h3>Dryfruit Sukhdi</h3>
 <p class="about">Rich ghee sukhdi with dry fruits.</p>
-<div class="buy"><div class="sizes" role="group" aria-label="Pack size"><span>125g pack</span></div><button class="btn">Add to cart</button></div>
+<div class="sizes" role="group" aria-label="Pack size"><span>125g pack</span></div>
+<div class="buy"><span class="price">₹199</span><button class="btn">Add to cart</button></div>
 </article>
 <article class="good" data-id="thepla" data-name="Thepla - Fresh" data-price="70" data-img="./public/images/thepla-fresh.png">
-<div class="shot"><img src="/public/food/thepla.webp" width="1000" height="1001" alt="A tall stack of fresh thepla" loading="lazy" decoding="async" style="--w:58%"></div>
-<div class="top"><h3>Fresh Thepla</h3><p class="price">₹70</p></div>
+<h3>Fresh Thepla</h3>
 <p class="about">Soft, spiced flatbread made fresh.</p>
-<div class="buy"><div class="sizes" role="group" aria-label="Pack size"><button data-size="125g" data-price="70" aria-pressed="true">125g</button><button data-size="250g" data-price="140" aria-pressed="false">250g</button></div><button class="btn">Add to cart</button></div>
+<div class="sizes" role="group" aria-label="Pack size"><button data-size="125g" data-price="70" aria-pressed="true">125g</button><button data-size="250g" data-price="140" aria-pressed="false">250g</button></div>
+<div class="buy"><span class="price">₹70</span><button class="btn">Add to cart</button></div>
 </article>
 <article class="good" data-id="pure-roots-chips" data-name="Pure Roots Chips" data-price="50" data-img="./public/images/pure-roots-chips.jpg">
-<div class="shot"><img src="/public/food/chips.webp" width="1100" height="869" alt="Root vegetable chips in a glass bowl" loading="lazy" decoding="async" style="--w:70%"></div>
-<div class="top"><h3>Pure Roots Chips</h3><p class="price">₹50</p></div>
+<h3>Pure Roots Chips</h3>
 <p class="about">Crispy root vegetable chips.</p>
-<div class="buy"><button class="btn">Add to cart</button></div>
+<div class="sizes"><span>One pack</span></div>
+<div class="buy"><span class="price">₹50</span><button class="btn">Add to cart</button></div>
 </article>
 </div>
+</div>
+<p class="boxnote">The box is drawn for this page. Your food comes in the pack size you pick.</p>
 </section>
 
 <section class="wrap sec" id="kitchen">
-<div class="pair"><figure><img src="/public/food/sesame.webp" width="1200" height="900" alt="Close-up of a laddu covered in toasted sesame" loading="lazy"><figcaption>Sesame</figcaption></figure><figure><img src="/public/food/jaggery.webp" width="900" height="580" alt="Pieces of jaggery in a clay jar" loading="lazy"><figcaption>Jaggery</figcaption></figure></div>
-<div class="words"><h2>Til is sesame, gud is jaggery</h2><div><p>Our kitchen is our home. Every morning begins with the freshest ingredients from local markets, and spices ground by hand.</p><p style="margin-top:12px">No preservatives, no artificial colours. Just patient cooking and small batches.</p><a class="txt" href="/about">Read our story</a></div></div>
+<div class="til"><div class="say"><h2>Til is sesame, gud is jaggery</h2><p>Our kitchen is our home. Every morning begins with the freshest ingredients from local markets, and spices ground by hand.</p><a class="txt" href="/about">Read our story</a></div><canvas id="seeds" role="img" aria-label="A round laddu drawn from hundreds of sesame seeds"></canvas></div>
 </section>
 
-<section class="wrap sec" style="padding-top:0">
+<section class="wrap sec">
+<h2>What you get</h2>
+<div class="real"><figure><div><img src="/public/food/laddu-s.webp" width="800" height="698" alt="Til gud laddus in a wooden bowl" loading="lazy" decoding="async" style="--w:72%"></div><figcaption>Til Gud Laddu</figcaption></figure><figure><div><img src="/public/food/sukhdi.webp" width="1000" height="1039" alt="A stack of sukhdi topped with coconut" loading="lazy" decoding="async" style="--w:52%"></div><figcaption>Dryfruit Sukhdi</figcaption></figure><figure><div><img src="/public/food/thepla.webp" width="1000" height="1001" alt="A tall stack of fresh thepla" loading="lazy" decoding="async" style="--w:56%"></div><figcaption>Fresh Thepla</figcaption></figure><figure><div><img src="/public/food/chips.webp" width="1100" height="869" alt="Root vegetable chips in a glass bowl" loading="lazy" decoding="async" style="--w:68%"></div><figcaption>Pure Roots Chips</figcaption></figure></div>
+</section>
+
+<section class="wrap sec work">
+<h2>From our stove to your door</h2>
 <div class="how"><div><h3>Order here or on WhatsApp</h3><p>Pick your food and pack size. We confirm every order with you first.</p></div><div><h3>Made fresh for you</h3><p>We cook in small batches after you order, so nothing sits on a shelf.</p></div><div><h3>Delivered to your door</h3><p>We deliver in Virar and Mumbai areas. It costs ₹30, or nothing over ₹399, and you pay in cash when it arrives.</p></div></div>
 <p class="note">Our food can contain nuts, dairy, gluten and sesame, and it is made in a home kitchen. If you have an allergy, please message us before you order.</p>
 </section>
@@ -125,5 +128,7 @@
 <script src="/js/supabase-config.js" defer></script>
 <script src="/js/shop.js?v=1" defer></script>
 <script src="/js/head.js?v=1" defer></script>
+<script src="/js/seeds.js" defer></script>
+<script src="/js/box.js" defer></script>
 </body>
 </html>

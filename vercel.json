@@ -24,7 +24,7 @@
   ],
   "routes": [
     {
-      "src": "/public/(fonts|food)/(.*)",
+      "src": "/public/(fonts|food|box)/(.*)",
       "headers": {
         "Cache-Control": "public, max-age=604800"
       },
